@@ -1,7 +1,7 @@
 PORTNAME=	mutt
-DISTVERSION=	2.4.3
+DISTVERSION=	2.5.0
 CATEGORIES+=	mail
-MASTER_SITES=	ftp://ftp.mutt.org/pub/mutt/ \
+MASTER_SITES=	http://ftp.mutt.org/pub/mutt/ \
 		https://bitbucket.org/mutt/mutt/downloads/
 
 MAINTAINER=	koue@chaosophia.net

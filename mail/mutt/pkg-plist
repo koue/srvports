@@ -35,7 +35,6 @@ share/doc/mutt/samples/Pine.rc
 share/doc/mutt/samples/Tin.rc
 share/doc/mutt/samples/bgedit-detectgui.sh
 share/doc/mutt/samples/bgedit-screen-tmux.sh
-share/doc/mutt/samples/ca-bundle.crt
 share/doc/mutt/samples/colors.default
 share/doc/mutt/samples/colors.linux
 share/doc/mutt/samples/gpg.rc
